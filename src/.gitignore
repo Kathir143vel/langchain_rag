@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# ChromaDB (Database files)
+chroma_db/
+.chroma/
+
+# Environment variables
+.env
+
+# IDEs (VSCode, PyCharm)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+ruff.toml
+.pre-commit-config.yaml
+pyproject.toml

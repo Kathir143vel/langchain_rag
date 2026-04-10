@@ -1,0 +1,32 @@
+# Core AI & ML
+torch
+sentence-transformers
+transformers>=4.40.0
+FlagEmbedding
+
+# Marker PDF (The new version)
+marker-pdf>=1.10.0
+
+# Specific Marker dependencies (Relaxed for stability)
+onnxruntime>=1.16.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+pymupdf>=1.23.0
+pymupdf4llm>=0.0.2
+lxml>=4.9.0
+
+# LangChain Ecosystem
+langchain
+langchain-community
+langchain-text-splitters
+langchain-groq
+
+# Database & Clients
+chromadb
+groq
+
+# Utilities
+python-dotenv
+python-docx
+beautifulsoup4
+requests
